@@ -6,6 +6,6 @@ export interface Track {
 }
 
 export interface TrackToCreate {
-    habit_id: number,
+    habit_id?: number,
     done: boolean
 }
